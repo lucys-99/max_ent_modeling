@@ -1,4 +1,4 @@
-## This repository is part of a lecture to demonstrate and example for Maximum Entropy Modeling
+## This repository is part of a lecture to demonstrate an example for Maximum Entropy Modeling
 
 ### The problem: 
 How should we assume the probability distribution of a die when multiple tosses yields an average of 4.7? 
@@ -36,6 +36,3 @@ Probability Sum: 1.00000000
 Calculated Mean: 4.70000000 (Target: 4.7)
 ---------------------------------
 ```
-
-
-## Detailed explanation: 
